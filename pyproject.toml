@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smskhata"
+version = "0.1.0"
+description = "Indian bank/UPI SMS text to a clean expense ledger. 100% offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Tushar Parihar (Zanster01)" }]
+keywords = ["upi", "bank-sms", "expense-tracker", "india", "offline", "csv"]
+
+[project.scripts]
+smskhata = "smskhata.cli:main"
+
+[tool.setuptools]
+packages = ["smskhata"]
